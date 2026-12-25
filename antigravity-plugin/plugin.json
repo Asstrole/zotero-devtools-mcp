@@ -1,0 +1,17 @@
+{
+  "name": "zotero-devtools",
+  "displayName": "Zotero DevTools (Marionette Live UI Bridge)",
+  "version": "0.1.0",
+  "description": "Chrome-DevTools-style live UI automation, DOM/CSS inspection, Dark/Light theme switching, screenshots, and .xpi hot-staging for Zotero 7-10 over Mozilla Marionette in an air-gapped Copy-on-Write Dev Sandbox.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Aporia Atelier",
+    "url": "https://github.com/Asstrole/zotero-devtools-mcp"
+  },
+  "repository": "https://github.com/Asstrole/zotero-devtools-mcp",
+  "suggestedPrompts": [
+    "Launch the Zotero Dev Sandbox, list installed add-ons, and take a live screenshot",
+    "Inspect the active Zotero Item-Pane DOM bounding boxes and test Dark vs Light theme contrast",
+    "Hot-install my built Zotero .xpi into the Dev Sandbox and check Gecko console errors"
+  ]
+}

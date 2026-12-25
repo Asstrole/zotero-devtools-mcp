@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 176" width="820" height="176" role="img" aria-label="zotero-devtools-mcp — Live Mozilla Marionette DevTools MCP &amp; Air-Gapped CoW Sandbox">
+  <style>
+    .bg { fill: #0b1120; stroke: #334155; }
+    .card { fill: #111827; stroke: #334155; }
+    .title { fill: #f8fafc; }
+    .sub { fill: #94a3b8; }
+    .mono { fill: #cbd5e1; }
+    .pill-bg { fill: #064e3b; stroke: #10b981; }
+    .pill-fg { fill: #d1fae5; }
+    .pill2-bg { fill: #1e1b4b; stroke: #818cf8; }
+    .pill2-fg { fill: #e0e7ff; }
+    @media (prefers-color-scheme: light) {
+      .bg { fill: #f8fafc; stroke: #cbd5e1; }
+      .card { fill: #ffffff; stroke: #cbd5e1; }
+      .title { fill: #0f172a; }
+      .sub { fill: #475569; }
+      .mono { fill: #334155; }
+      .pill-bg { fill: #ecfdf5; stroke: #059669; }
+      .pill-fg { fill: #065f46; }
+      .pill2-bg { fill: #eef2ff; stroke: #4f46e5; }
+      .pill2-fg { fill: #3730a3; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="zGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f87171"/>
+      <stop offset="100%" stop-color="#dc2626"/>
+    </linearGradient>
+    <linearGradient id="mGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+
+  <rect class="bg" x="2" y="2" width="816" height="172" rx="16" stroke-width="1.5"/>
+
+  <!-- Left Bento Emblem -->
+  <rect class="card" x="24" y="26" width="124" height="124" rx="22" stroke-width="1.5"/>
+  <path d="M52 54h52L66 110h42" fill="none" stroke="url(#zGrad)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="116" cy="116" r="21" fill="#064e3b" stroke="url(#mGrad)" stroke-width="2.8"/>
+  <path d="M108 111l7 5-7 5M117 121h7" fill="none" stroke="#6ee7b7" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Title & Subtitle -->
+  <text class="title" x="172" y="58" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="27" font-weight="800" letter-spacing="-0.02em">zotero-devtools-mcp</text>
+  <text class="sub" x="172" y="84" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14.2" font-weight="500">Live Mozilla Marionette DevTools MCP Server &amp; Air-Gapped CoW Sandbox for Zotero 7–10</text>
+
+  <!-- Architecture Conduit Pills -->
+  <rect class="pill-bg" x="172" y="102" width="214" height="26" rx="13" stroke-width="1.2"/>
+  <text class="pill-fg" x="279" y="119" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">DEV SANDBOX · :23129 · SYNC OFF</text>
+
+  <rect class="pill2-bg" x="398" y="102" width="188" height="26" rx="13" stroke-width="1.2"/>
+  <text class="pill2-fg" x="492" y="119" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">MARIONETTE v3 · 127.0.0.1:2828</text>
+
+  <rect class="card" x="598" y="102" width="194" height="26" rx="13" stroke-width="1.2"/>
+  <text class="mono" x="695" y="119" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">PYTHON 3.10+ · 0 DEPS · MIT</text>
+
+  <text class="sub" x="172" y="149" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">16 MCP Tools: screenshots · DOM/XUL snapshots · chrome/content JS · Dark/Light · console · XPI hot-stage</text>
+</svg>

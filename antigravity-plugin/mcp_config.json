@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "zotero-devtools": {
+      "command": "zotero-devtools-mcp",
+      "args": ["serve"]
+    }
+  }
+}

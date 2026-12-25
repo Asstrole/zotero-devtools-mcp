@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zotero-devtools-mcp"
+version = "0.1.0"
+description = "Chrome-DevTools-style MCP server and air-gapped Copy-on-Write Dev Sandbox for live Zotero 7-10 (Gecko/Marionette) UI automation, DOM/CSS inspection, screenshots, and add-on hot-staging."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+  { name = "Aporia Atelier", email = "Asstrole@users.noreply.github.com" }
+]
+keywords = [
+  "zotero",
+  "mcp",
+  "marionette",
+  "devtools",
+  "gecko",
+  "plugin-development",
+  "automation",
+  "ui-testing"
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Software Development :: Testing",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/Asstrole/zotero-devtools-mcp"
+Repository = "https://github.com/Asstrole/zotero-devtools-mcp"
+Issues = "https://github.com/Asstrole/zotero-devtools-mcp/issues"
+
+[project.scripts]
+zotero-devtools-mcp = "zotero_devtools_mcp.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
