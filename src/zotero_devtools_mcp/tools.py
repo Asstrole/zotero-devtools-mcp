@@ -1,4 +1,4 @@
-"""Chrome-DevTools-equivalent MCP tools for live Zotero 7-10 UI inspection & automation.
+"""Chrome-DevTools-equivalent MCP tools for live Zotero 7-11 UI inspection & automation.
 
 Every tool runs over Mozilla Marionette (`127.0.0.1:2828` by default) against the
 air-gapped Zotero Dev Sandbox so AI coding agents and developers can watch and interact
@@ -581,7 +581,7 @@ class ZoteroDevToolsRuntime:
 
     # ------------------------------------------------------------------ Theme, Console & Add-ons
     def tool_emulate_theme(self, args: dict[str, Any]) -> dict[str, Any]:
-        """Live-switch Zotero 7-10 between `dark`, `light`, and `system` color schemes."""
+        """Live-switch Zotero 7-11 between `dark`, `light`, and `system` color schemes."""
         scheme = str(args.get("colorScheme") or "dark").strip().lower()
         if scheme not in ("dark", "light", "system"):
             raise ValueError("colorScheme must be 'dark', 'light', or 'system'")
@@ -671,7 +671,7 @@ class ZoteroDevToolsRuntime:
         )
 
     def tool_list_addons(self, _args: dict[str, Any]) -> Any:
-        """List installed Zotero 7-10 add-ons via Mozilla `AddonManager` + `ResearcherSuiteRegistry`."""
+        """List installed Zotero 7-11 add-ons via Mozilla `AddonManager` + `ResearcherSuiteRegistry`."""
         return self.tool_evaluate_script(
             {
                 "script": r"""

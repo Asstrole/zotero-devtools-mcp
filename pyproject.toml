@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "zotero-devtools-mcp"
 version = "0.1.0"
-description = "Chrome-DevTools-style MCP server and air-gapped Copy-on-Write Dev Sandbox for live Zotero 7-10 (Gecko/Marionette) UI automation, DOM/CSS inspection, screenshots, and add-on hot-staging."
+description = "Chrome-DevTools-style MCP server and air-gapped Copy-on-Write Dev Sandbox for live Zotero 7-11 (Gecko/Marionette) UI automation, DOM/CSS inspection, screenshots, and add-on hot-staging."
 readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.10"

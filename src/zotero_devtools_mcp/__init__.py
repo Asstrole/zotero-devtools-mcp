@@ -1,4 +1,4 @@
-"""zotero-devtools-mcp: Live Mozilla Marionette DevTools MCP & Air-Gapped Sandbox for Zotero 7-10."""
+"""zotero-devtools-mcp: Live Mozilla Marionette DevTools MCP & Air-Gapped Sandbox for Zotero 7-11."""
 
 from __future__ import annotations
 

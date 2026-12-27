@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use zotero-devtools-mcp in scholarly tool development or research engineering, please cite it using this metadata."
-title: "zotero-devtools-mcp: Live Mozilla Marionette DevTools MCP Server & Air-Gapped Sandbox for Zotero 7-10"
+title: "zotero-devtools-mcp: Live Mozilla Marionette DevTools MCP Server & Air-Gapped Sandbox for Zotero 7-11"
 type: software
 authors:
   - name: "Aporia Atelier"

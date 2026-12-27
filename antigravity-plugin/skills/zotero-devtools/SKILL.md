@@ -1,11 +1,11 @@
 ---
 name: zotero-devtools
-description: Uses the zotero-devtools MCP server (Mozilla Marionette Protocol v3) for live visual UI testing, DOM/XUL/XHTML bounding-box inspection, Dark/Light theme switching, screenshots, Gecko console debugging, and .xpi hot-staging inside an air-gapped Copy-on-Write Zotero 7-10 Dev Sandbox (~/Zotero-Dev). Use whenever testing, debugging, or visually inspecting Zotero plugins or dialogs live.
+description: Uses the zotero-devtools MCP server (Mozilla Marionette Protocol v3) for live visual UI testing, DOM/XUL/XHTML bounding-box inspection, Dark/Light theme switching, screenshots, Gecko console debugging, and .xpi hot-staging inside an air-gapped Copy-on-Write Zotero 7-11 Dev Sandbox (~/Zotero-Dev). Use whenever testing, debugging, or visually inspecting Zotero plugins or dialogs live.
 ---
 
-# Live Zotero 7–10 UI Debugging & Automation (`zotero-devtools`)
+# Live Zotero 7–11 UI Debugging & Automation (`zotero-devtools`)
 
-Use the `zotero-devtools` MCP server to interact visually and programmatically with a live **Zotero 7–10** desktop window on the user's screen — mirroring how `chrome-devtools` drives Chromium/Electron apps.
+Use the `zotero-devtools` MCP server to interact visually and programmatically with a live **Zotero 7–11** desktop window on the user's screen — mirroring how `chrome-devtools` drives Chromium/Electron apps.
 
 ## Standard Workflow
 

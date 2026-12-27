@@ -21,9 +21,9 @@ PYTHONPATH=src python3 -m unittest discover -s tests -v
   - Multi-monitor `xulstore.json` preservation across `sandbox reset` and refusal to initialize a sandbox inside a production Zotero directory.
 - **`tests/test_mcp_server.py`:** End-to-end JSON-RPC 2.0 `initialize`, `tools/list` (`16` tools), and `tools/call` schema/dispatch checks.
 
-## 2. Live Zotero 7–10 Desktop Verification
+## 2. Live Zotero 7–11 Desktop Verification
 
-On a workstation with Zotero 7–10 installed:
+On a workstation with Zotero 7–11 installed:
 
 ```bash
 zotero-devtools-mcp sandbox init

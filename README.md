@@ -1,26 +1,26 @@
 <p align="center">
-  <img src="docs/zotero-devtools-banner.svg" width="820" alt="zotero-devtools-mcp — Live Mozilla Marionette DevTools MCP Server and Air-Gapped CoW Sandbox for Zotero 7-10">
+  <img src="docs/zotero-devtools-banner.svg" width="820" alt="zotero-devtools-mcp — Live Mozilla Marionette DevTools MCP Server and Air-Gapped CoW Sandbox for Zotero 7-11">
 </p>
 
 <h1 align="center">zotero-devtools-mcp</h1>
 
 <p align="center">
-  <strong>Chrome-DevTools-style live UI automation, DOM/XUL/XHTML inspection, Dark/Light theme switching, screenshots, Gecko console diagnostics, and <code>.xpi</code> hot-staging for Zotero 7–10 (and Firefox / Thunderbird) — powered by pure Python 3.10+ stdlib.</strong>
+  <strong>Chrome-DevTools-style live UI automation, DOM/XUL/XHTML inspection, Dark/Light theme switching, screenshots, Gecko console diagnostics, and <code>.xpi</code> hot-staging for Zotero 7–11 (and Firefox / Thunderbird) — powered by pure Python 3.10+ stdlib.</strong>
 </p>
 
 ---
 
 ## Why This Exists
 
-Chromium and Electron apps (`Obsidian`, `VS Code`, web browsers) give AI coding agents live visual feedback through `chrome-devtools-mcp`. **Zotero 7–10** runs on **Mozilla Gecko (`Firefox ESR`)**, leaving Zotero plugin authors and AI assistants blind to real XUL/XHTML layout geometry, Dark/Light `@media (prefers-color-scheme)` contrast, Item-Pane card clipping, and runtime XPCOM deprecations unless they mock the DOM in Node.
+Chromium and Electron apps (`Obsidian`, `VS Code`, web browsers) give AI coding agents live visual feedback through `chrome-devtools-mcp`. **Zotero 7–11** runs on **Mozilla Gecko (`Firefox ESR`)**, leaving Zotero plugin authors and AI assistants blind to real XUL/XHTML layout geometry, Dark/Light `@media (prefers-color-scheme)` contrast, Item-Pane card clipping, and runtime XPCOM deprecations unless they mock the DOM in Node.
 
 Existing `zotero-mcp` servers solve *scholarly literature search* over Zotero's Web or Local HTTP API. **`zotero-devtools-mcp`** solves **live Zotero UI engineering and visual QA** over Mozilla's native **Marionette Protocol v3** (`127.0.0.1:2828`, supporting both privileged `chrome` and `content` contexts), paired with a 1-command **Air-Gapped Copy-on-Write Dev Sandbox** (`~/Zotero-Dev`).
 
-### How It Unlocks Stock Zotero 7–10 Marionette
+### How It Unlocks Stock Zotero 7–11 Marionette
 
-Stock Zotero 7–10 ships with `--marionette` and `--remote-allow-system-access` compiled in, yet standard `geckodriver` / Marionette `WebDriver:NewSession` connections hang indefinitely out of the box because Mozilla's `Marionette.sys.mjs` waits for Firefox's `"browser-idle-startup-tasks-finished"` (or Thunderbird's `"mail-idle-startup-tasks-finished"`) observer notification — neither of which Zotero emits.
+Stock Zotero 7–11 ships with `--marionette` and `--remote-allow-system-access` compiled in, yet standard `geckodriver` / Marionette `WebDriver:NewSession` connections hang indefinitely out of the box because Mozilla's `Marionette.sys.mjs` waits for Firefox's `"browser-idle-startup-tasks-finished"` (or Thunderbird's `"mail-idle-startup-tasks-finished"`) observer notification — neither of which Zotero emits.
 
-During `sandbox init`, `zotero-devtools-mcp` auto-generates a 1.5 KB bootstrapped bridge add-on (`zotero-devtools-bridge@aporia-atelier.xpi`) inside the sandbox profile that awaits `Zotero.uiReadyPromise`, stamps a visible **`DEV SANDBOX · :23129 · SYNC OFF`** toolbar pill, and emits `"browser-delayed-startup-finished"` + `"browser-idle-startup-tasks-finished"`, unlocking 100% of native Marionette on unmodified Zotero 7–10 builds.
+During `sandbox init`, `zotero-devtools-mcp` auto-generates a 1.5 KB bootstrapped bridge add-on (`zotero-devtools-bridge@aporia-atelier.xpi`) inside the sandbox profile that awaits `Zotero.uiReadyPromise`, stamps a visible **`DEV SANDBOX · :23129 · SYNC OFF`** toolbar pill, and emits `"browser-delayed-startup-finished"` + `"browser-idle-startup-tasks-finished"`, unlocking 100% of native Marionette on unmodified Zotero 7–11 builds.
 
 ---
 
@@ -128,14 +128,14 @@ PYTHONPATH=src python3 -m unittest discover -s tests -v
 
 ### APA 7th Edition (§10.10)
 
-> Aporia Atelier. (2026). *zotero-devtools-mcp: Live Mozilla Marionette DevTools MCP server & air-gapped sandbox for Zotero 7–10* (Version 0.1.0) [Computer software]. GitHub. https://github.com/Asstrole/zotero-devtools-mcp
+> Aporia Atelier. (2026). *zotero-devtools-mcp: Live Mozilla Marionette DevTools MCP server & air-gapped sandbox for Zotero 7–11* (Version 0.1.0) [Computer software]. GitHub. https://github.com/Asstrole/zotero-devtools-mcp
 
 ### BibTeX
 
 ```bibtex
 @software{aporia_atelier_zotero_devtools_mcp_2026,
   author       = {{Aporia Atelier}},
-  title        = {{zotero-devtools-mcp}: Live Mozilla Marionette DevTools MCP Server \& Air-Gapped Sandbox for Zotero 7--10},
+  title        = {{zotero-devtools-mcp}: Live Mozilla Marionette DevTools MCP Server \& Air-Gapped Sandbox for Zotero 7--11},
   version      = {0.1.0},
   year         = {2026},
   url          = {https://github.com/Asstrole/zotero-devtools-mcp},

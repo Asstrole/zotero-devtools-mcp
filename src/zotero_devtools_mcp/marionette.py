@@ -1,4 +1,4 @@
-"""Pure-Python Mozilla Marionette Protocol v3 client for Zotero 7-10 (Gecko).
+"""Pure-Python Mozilla Marionette Protocol v3 client for Zotero 7-11 (Gecko).
 
 Implements length-prefixed UTF-8 byte framing (`<byte_len>:<json_utf8>`) over
 loopback TCP (`127.0.0.1:2828` by default) with automatic session establishment,

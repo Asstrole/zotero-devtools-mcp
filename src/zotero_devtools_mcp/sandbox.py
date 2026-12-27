@@ -1,4 +1,4 @@
-"""Air-gapped Copy-on-Write Zotero 7-10 Dev Sandbox provisioner and lifecycle manager.
+"""Air-gapped Copy-on-Write Zotero 7-11 Dev Sandbox provisioner and lifecycle manager.
 
 Safety Invariants:
 1. NEVER modifies the production Zotero data directory, profile directory, or `profiles.ini`.
@@ -354,7 +354,7 @@ def write_marionette_bridge_xpi(profile_dir: Path, http_port: int) -> Path:
     Why this exists:
     Mozilla's `Marionette.sys.mjs` blocks `WebDriver:NewSession` waiting for Firefox's
     `browser-idle-startup-tasks-finished` (or Thunderbird's `mail-idle-startup-tasks-finished`)
-    observer notification, neither of which stock Zotero 7-10 emits. This 40-line bootstrap
+    observer notification, neither of which stock Zotero 7-11 emits. This 40-line bootstrap
     extension waits for `Zotero.uiReadyPromise` and `zoteroPane.xhtml` load completion, stamps
     the visible `DEV SANDBOX · :<port> · SYNC OFF` indicator so the user never confuses the
     sandbox with Production Zotero, and notifies `browser-delayed-startup-finished` +

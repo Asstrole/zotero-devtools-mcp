@@ -42,7 +42,7 @@
 
   <!-- Title & Subtitle -->
   <text class="title" x="172" y="58" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="27" font-weight="800" letter-spacing="-0.02em">zotero-devtools-mcp</text>
-  <text class="sub" x="172" y="84" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14.2" font-weight="500">Live Mozilla Marionette DevTools MCP Server &amp; Air-Gapped CoW Sandbox for Zotero 7–10</text>
+  <text class="sub" x="172" y="84" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14.2" font-weight="500">Live Mozilla Marionette DevTools MCP Server &amp; Air-Gapped CoW Sandbox for Zotero 7–11</text>
 
   <!-- Architecture Conduit Pills -->
   <rect class="pill-bg" x="172" y="102" width="214" height="26" rx="13" stroke-width="1.2"/>

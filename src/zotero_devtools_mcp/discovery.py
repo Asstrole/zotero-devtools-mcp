@@ -1,4 +1,4 @@
-"""Cross-platform Zotero 7-10 binary, profile, and data-directory auto-discovery.
+"""Cross-platform Zotero 7-11 binary, profile, and data-directory auto-discovery.
 
 Zero third-party dependencies. Supports:
 - Linux: Native binary (/usr/bin/zotero, /opt/zotero/zotero, ~/Zotero_linux-*/zotero),
@@ -104,7 +104,7 @@ def _parse_js_string(raw: str) -> Optional[str]:
 
 
 def discover_zotero_binary(explicit_bin: Optional[str] = None) -> Optional[ZoteroBinary]:
-    """Locate a runnable Zotero 7-10 executable across Linux, macOS, and Windows."""
+    """Locate a runnable Zotero 7-11 executable across Linux, macOS, and Windows."""
     override = explicit_bin or os.environ.get("ZOTERO_DEVTOOLS_BIN", "").strip()
     if override:
         if override.startswith("flatpak:"):

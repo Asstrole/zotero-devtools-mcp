@@ -240,7 +240,7 @@ def build_tool_registry(
         ),
         "emulate_theme": (
             rt.tool_emulate_theme,
-            "Live-toggle Zotero 7-10 between 'dark', 'light', and 'system' color schemes.",
+            "Live-toggle Zotero 7-11 between 'dark', 'light', and 'system' color schemes.",
             _schema(
                 {
                     "colorScheme": {
@@ -268,7 +268,7 @@ def build_tool_registry(
         ),
         "list_addons": (
             rt.tool_list_addons,
-            "List installed Zotero 7-10 bootstrapped add-ons (`AddonManager`) and registered suite plugins.",
+            "List installed Zotero 7-11 bootstrapped add-ons (`AddonManager`) and registered suite plugins.",
             _schema({}),
             True,
         ),
@@ -329,7 +329,7 @@ class ZoteroDevToolsMcpServer:
                     "capabilities": {"tools": {}},
                     "serverInfo": {"name": "zotero-devtools", "version": __version__},
                     "instructions": (
-                        "Live Mozilla Marionette DevTools bridge for Zotero 7-10. Always operate "
+                        "Live Mozilla Marionette DevTools bridge for Zotero 7-11. Always operate "
                         "against the air-gapped Dev Sandbox (`launch_sandbox` / `status`), which "
                         "disables Cloud/WebDAV sync and isolates HTTP Local API on :23120."
                     ),

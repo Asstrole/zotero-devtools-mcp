@@ -1,6 +1,6 @@
 # Contributing to `zotero-devtools-mcp`
 
-Contributions fixing cross-platform Zotero discovery edge cases (Linux Flatpak/Snap/native, macOS APFS, Windows), Gecko/Marionette protocol updates across Zotero 7–10, and MCP client compatibility are welcome.
+Contributions fixing cross-platform Zotero discovery edge cases (Linux Flatpak/Snap/native, macOS APFS, Windows), Gecko/Marionette protocol updates across Zotero 7–11, and MCP client compatibility are welcome.
 
 ## Design Constraints
 

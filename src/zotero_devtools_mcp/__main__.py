@@ -41,7 +41,7 @@ def main(argv: list[str] | None = None) -> int:
 
     parser = argparse.ArgumentParser(
         prog="zotero-devtools-mcp",
-        description="Mozilla Marionette DevTools MCP server & air-gapped CoW Dev Sandbox for Zotero 7-10.",
+        description="Mozilla Marionette DevTools MCP server & air-gapped CoW Dev Sandbox for Zotero 7-11.",
     )
     parser.add_argument("--version", action="version", version=f"%(prog)s {__version__}")
     parser.add_argument("--sandbox-dir", help="Override Dev Sandbox root directory.")
